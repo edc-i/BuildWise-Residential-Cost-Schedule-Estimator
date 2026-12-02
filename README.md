@@ -1,4 +1,4 @@
-# BuildWise: Residential Cost and Schedule Estimator
+# BuildWise: Residential Cost and Schedule Estimator (Group1 Capstone Project)
 
 BuildWise is a Python and Streamlit capstone application that demonstrates an early-planning workflow for Philippine residential construction projects. Users enter project details to view a preliminary cost estimate, a typical component breakdown, an illustrative Critical Path Method (CPM) schedule, and a plain-language explanation.
 
